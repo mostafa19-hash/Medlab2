@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title data-i18n="meta-title">Medlab - home</title>
+  <meta name="title" content="Medlab - home">
+  <meta name="description" content="This is a medical html template made by codewithsadee" data-i18n="meta-description">
+
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Rubik:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <link rel="preload" as="image" href="./assets/images/hero-banner.png">
+  <link rel="preload" as="image" href="./assets/images/hero-bg.png">
+
+</head>
+
+<body id="top">
+
+  <div class="preloader" data-preloader>
+    <div class="circle"></div>
+  </div>
+
+  <header class="header" data-header>
+    <div class="container">
+
+      <a href="#home" class="logo">
+        <img src="./assets/images/logo.svg" width="136" height="46" alt="Medlab home">
+      </a>
+
+      <nav class="navbar" data-navbar>
+
+        <div class="navbar-top">
+
+          <a href="#home" class="logo">
+            <img src="./assets/images/logo.svg" width="136" height="46" alt="Medlab home">
+          </a>
+
+          <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
+
+        </div>
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <a href="#home" class="navbar-link title-md" data-i18n="nav-home">Home</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#service" class="navbar-link title-md" data-i18n="nav-services">Services</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#about" class="navbar-link title-md" data-i18n="nav-about">About</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#blog" class="navbar-link title-md" data-i18n="nav-blog">Blog</a>
+          </li>
+
+          <li class="navbar-item">
+            <a href="#contact" class="navbar-link title-md" data-i18n="nav-contact">Contact</a>
+          </li>
+
+        </ul>
+
+        <ul class="social-list">
+          <li><a href="#" class="social-link"><ion-icon name="logo-twitter"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-facebook"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-pinterest"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-instagram"></ion-icon></a></li>
+          <li><a href="#" class="social-link"><ion-icon name="logo-youtube"></ion-icon></a></li>
+        </ul>
+
+      </nav>
+
+      <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+        <ion-icon name="menu-outline"></ion-icon>
+      </button>
+
+      <div class="header-buttons" style="display: flex; gap: 10px; align-items: center;">
+        <a href="mailto:mostafaworkspace60@gmail.com?subject=Appointment Request&body=Hello, I would like to make an appointment." 
+          class="btn has-before title-md" 
+          data-i18n="btn-appointment">
+          Make Appointment
+        </a>
+        <button id="lang-toggle" class="btn title-md" data-i18n="btn-lang-toggle">Ar / En</button>
+      </div>
+
+      <div class="overlay" data-nav-toggler data-overlay></div>
+
+    </div>
+  </header>
+
+  <main>
+    <article>
+
+      <section class="section hero" id="home" style="background-image: url('./assets/images/hero-bg.png')" aria-label="home">
+        <div class="container">
+
+          <div class="hero-content">
+            <p class="hero-subtitle has-before" data-reveal="left" data-i18n="hero-subtitle">Welcome To Medlab</p>
+
+            <h1 class="headline-lg hero-title" data-reveal="left" data-i18n="hero-title">
+              Find Nearest <br> Doctor.
+            </h1>
+
+            <div class="hero-card" data-reveal="left">
+              <p class="title-lg card-text" data-i18n="hero-card-text">
+                Search doctors. clinics. hospitals. etc.
+              </p>
+
+              <div class="wrapper">
+                <div class="input-wrapper title-lg">
+                  <input type="text" name="location" placeholder="Locations" class="input-field" data-i18n-placeholder="input-location">
+                  <ion-icon name="location"></ion-icon>
+                </div>
+
+                <button class="btn has-before">
+                  <ion-icon name="search"></ion-icon>
+                  <span class="span title-md" data-i18n="btn-find-now">Find Now</span>
+                </button>
+              </div>
+
+            </div>
+
+          </div>
+
+          <figure class="hero-banner" data-reveal="right">
+            <img src="./assets/images/hero-banner.png" width="590" height="517" loading="eager" alt="hero banner" class="w-100">
+          </figure>
+
+        </div>
+      </section>
+
+<section id="service" aria-label="service">
+  <div class="container">
+    <ul class="service-list">
+      <li>
+        <div class="service-card" data-reveal="bottom">
+          <div class="card-icon">
+            <img src="./assets/images/icon-1.png" width="71" height="71" loading="lazy" alt="icon" data-i18n-alt="service-psychiatry-icon">
+          </div>
+          <h3 class="headline-sm card-title">
+            <a href="#" data-i18n="service-psychiatry">Psychiatry</a>
+          </h3>
+          <p class="card-text" data-i18n="service-psychiatry-text">
+            Specialized mental health care in a safe, private environment
+          </p>
+          <button class="btn-circle" aria-label="read more about psychiatry" data-i18n-aria="service-psychiatry-readmore">
+            <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+      </li>
+
+      <li>
+        <div class="service-card" data-reveal="bottom">
+          <div class="card-icon">
+            <img src="./assets/images/icon-2.png" width="71" height="71" loading="lazy" alt="icon" data-i18n-alt="service-gynecology-icon">
+          </div>
+          <h3 class="headline-sm card-title">
+            <a href="#" data-i18n="service-gynecology">Gynecology</a>
+          </h3>
+          <p class="card-text" data-i18n="service-gynecology-text">
+            Comprehensive medical care for women's health at all stages
+          </p>
+          <button class="btn-circle" aria-label="read more about Gynecology" data-i18n-aria="service-gynecology-readmore">
+            <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+      </li>
+
+      <li>
+        <div class="service-card" data-reveal="bottom">
+          <div class="card-icon">
+            <img src="./assets/images/icon-3.png" width="71" height="71" loading="lazy" alt="icon" data-i18n-alt="service-pulmonology-icon">
+          </div>
+          <h3 class="headline-sm card-title">
+            <a href="#" data-i18n="service-pulmonology">Pulmonology</a>
+          </h3>
+          <p class="card-text" data-i18n="service-pulmonology-text">
+            Advanced diagnosis and treatment for all respiratory issues
+          </p>
+          <button class="btn-circle" aria-label="read more about Pulmonology" data-i18n-aria="service-pulmonology-readmore">
+            <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+      </li>
+
+      <li>
+        <div class="service-card" data-reveal="bottom">
+          <div class="card-icon">
+            <img src="./assets/images/icon-4.png" width="71" height="71" loading="lazy" alt="icon" data-i18n-alt="service-orthopedics-icon">
+          </div>
+          <h3 class="headline-sm card-title">
+            <a href="#" data-i18n="service-orthopedics">Orthopedics</a>
+          </h3>
+          <p class="card-text" data-i18n="service-orthopedics-text">
+            Effective solutions for joint and bone pain to restore mobility
+          </p>
+          <button class="btn-circle" aria-label="read more about Orthopedics" data-i18n-aria="service-orthopedics-readmore">
+            <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+
+
+
+
+<!-- 
+  - #ABOUT
+-->
+<section class="section about" id="about" aria-labelledby="about-label">
+  <div class="container">
+
+    <div class="about-content">
+
+      <p class="section-subtitle title-lg has-after" id="about-label" data-reveal="left" data-i18n="about-subtitle">About Us</p>
+
+      <h2 class="headline-md" data-reveal="left" data-i18n="about-title">Experienced Workers</h2>
+
+      <p class="section-text" data-reveal="left" data-i18n="about-text">
+        We are committed to providing the highest standards of healthcare through a distinguished medical team and the latest therapeutic technologies.
+      </p>
+
+      <ul class="tab-list" data-reveal="left">
+
+        <li>
+          <button class="tab-btn active" data-i18n="tab-btn-0">Vision</button>
+        </li>
+
+        <li>
+          <button class="tab-btn" data-i18n="tab-btn-1">Mission</button>
+        </li>
+
+        <li>
+          <button class="tab-btn" data-i18n="tab-btn-2">Strategy</button>
+        </li>
+
+      </ul>
+
+      <p class="tab-text" data-reveal="left" data-i18n="tab-0">
+        To be the leading and most trusted healthcare provider in the region, recognized for excellence in patient care and medical innovation.
+      </p>
+
+      <div class="wrapper">
+
+        <ul class="about-list">
+
+          <li class="about-item" data-reveal="left">
+            <ion-icon name="checkmark-circle-outline"></ion-icon>
+            <span class="span" data-i18n="about-item-0">24/7 Emergency Care</span>
+          </li>
+
+          <li class="about-item" data-reveal="left">
+            <ion-icon name="checkmark-circle-outline"></ion-icon>
+            <span class="span" data-i18n="about-item-1">Advanced Medical Facilities</span>
+          </li>
+
+          <li class="about-item" data-reveal="left">
+            <ion-icon name="checkmark-circle-outline"></ion-icon>
+            <span class="span" data-i18n="about-item-2">Expert Medical Team</span>
+          </li>
+
+          <li class="about-item" data-reveal="left">
+            <ion-icon name="checkmark-circle-outline"></ion-icon>
+            <span class="span" data-i18n="about-item-3">Patient-Centered Approach</span>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </div>
+
+    <figure class="about-banner" data-reveal="right">
+      <img src="./assets/images/about-banner.png" width="554" height="678" loading="lazy" alt="about banner"
+        class="w-100">
+    </figure>
+
+  </div>
+</section>
+
+<!-- 
+  - #LISTING / SERVICES
+-->
+<section class="section listing" aria-labelledby="listing-label">
+  <div class="container">
+
+    <ul class="grid-list">
+
+      <li>
+        <p class="section-subtitle title-lg" id="listing-label" data-reveal="left" data-i18n="listing-subtitle">Doctors Listing</p>
+
+        <h2 class="headline-md" data-reveal="left" data-i18n="listing-title">Browse by specialist</h2>
+      </li>
+
+      <li>
+        <div class="listing-card" data-reveal="bottom">
+          <div class="card-icon">
+            <img src="./assets/images/icon-1.png" width="71" height="71" loading="lazy" alt="Psychiatry icon" data-i18n-alt="service-1-alt">
+          </div>
+          <div>
+            <h3 class="headline-sm card-title" data-i18n="service-1-title">Psychiatry</h3>
+            <p class="card-text" data-i18n="service-1-text">Mental Health</p>
+          </div>
+        </div>
+      </li>
+
+      <li>
+        <div class="listing-card" data-reveal="bottom">
+          <div class="card-icon">
+            <img src="./assets/images/icon-2.png" width="71" height="71" loading="lazy" alt="Gynecology icon" data-i18n-alt="service-2-alt">
+          </div>
+          <div>
+            <h3 class="headline-sm card-title" data-i18n="service-2-title">Gynecology</h3>
+            <p class="card-text" data-i18n="service-2-text">Women's Care</p>
+          </div>
+        </div>
+      </li>
+
+      <li>
+        <div class="listing-card" data-reveal="bottom">
+          <div class="card-icon">
+            <img src="./assets/images/icon-4.png" width="71" height="71" loading="lazy" alt="Pulmonology icon" data-i18n-alt="service-3-alt">
+          </div>
+          <div>
+            <h3 class="headline-sm card-title" data-i18n="service-3-title">Pulmonology</h3>
+            <p class="card-text" data-i18n="service-3-text">Chest Care</p>
+          </div>
+        </div>
+      </li>
+
+      <li>
+        <div class="listing-card" data-reveal="bottom">
+          <div class="card-icon">
+            <img src="./assets/images/icon-5.png" width="71" height="71" loading="lazy" alt="Orthopedics icon" data-i18n-alt="service-4-alt">
+          </div>
+          <div>
+            <h3 class="headline-sm card-title" data-i18n="service-4-title">Orthopedics</h3>
+            <p class="card-text" data-i18n="service-4-text">Bone Health</p>
+          </div>
+        </div>
+      </li>
+
+      <li>
+        <div class="listing-card" data-reveal="bottom">
+          <div class="card-icon">
+            <img src="./assets/images/icon-6.png" width="71" height="71" loading="lazy" alt="Pediatrics icon" data-i18n-alt="service-5-alt">
+          </div>
+          <div>
+            <h3 class="headline-sm card-title" data-i18n="service-5-title">Pediatrics</h3>
+            <p class="card-text" data-i18n="service-5-text">Kids' Health</p>
+          </div>
+        </div>
+      </li>
+
+      <li>
+        <div class="listing-card" data-reveal="bottom">
+          <div class="card-icon">
+            <img src="./assets/images/icon-7.png" width="71" height="71" loading="lazy" alt="Cardiology icon" data-i18n-alt="service-6-alt">
+          </div>
+          <div>
+            <h3 class="headline-sm card-title" data-i18n="service-6-title">Cardiology</h3>
+            <p class="card-text" data-i18n="service-6-text">Heart Health</p>
+          </div>
+        </div>
+      </li>
+
+    </ul>
+
+  </div>
+</section>
+
+
+
+
+
+<!-- 
+  - #BLOG
+-->
+
+<section class="section blog" id="blog" aria-labelledby="blog-label">
+  <div class="container">
+
+    <p class="section-subtitle title-lg text-center" id="blog-label" data-reveal="bottom" data-i18n="blog-subtitle">
+      News & Article
+    </p>
+
+    <h2 class="section-title headline-md text-center" data-reveal="bottom" data-i18n="blog-title">
+      Latest Articles
+    </h2>
+
+    <ul class="grid-list">
+
+      <li>
+        <div class="blog-card has-before has-after" data-reveal="bottom">
+
+          <div class="meta-wrapper">
+
+            <div class="card-meta">
+              <ion-icon name="person-outline"></ion-icon>
+              <span class="span" data-i18n="blog-admin">By Admin</span>
+            </div>
+
+            <div class="card-meta">
+              <ion-icon name="folder-outline"></ion-icon>
+              <span class="span" data-i18n="blog-category">Specialist</span>
+            </div>
+
+          </div>
+
+          <h3 class="headline-sm card-title" data-i18n="blog-1-title">
+            Could intermittent fasting reduce stomach cancer
+          </h3>
+
+          <time class="title-sm date" datetime="2026-03-30" data-i18n="blog-1-date">
+            30 March, 2026
+          </time>
+
+          <p class="card-text" data-i18n="blog-1-text">
+            Research shows that intermittent fasting effectively improves health and boosts immunity.
+            This simple lifestyle change helps in cellular repair and promotes long-term body wellness and heart health
+          </p>
+
+          <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9920353/" class="btn-text title-lg" target="_blank" data-i18n="blog-readmore">
+            Read More
+          </a>
+
+        </div>
+      </li>
+
+      <li>
+        <div class="blog-card has-before has-after" data-reveal="bottom">
+
+          <div class="meta-wrapper">
+
+            <div class="card-meta">
+              <ion-icon name="person-outline"></ion-icon>
+              <span class="span" data-i18n="blog-admin">By Admin</span>
+            </div>
+
+            <div class="card-meta">
+              <ion-icon name="folder-outline"></ion-icon>
+              <span class="span" data-i18n="blog-category">Specialist</span>
+            </div>
+
+          </div>
+
+          <h3 class="headline-sm card-title" data-i18n="blog-2-title">
+            Give children more autonomy during the pandemic
+          </h3>
+
+          <time class="title-sm date" datetime="2026-03-25" data-i18n="blog-2-date">
+            25 March, 2026
+          </time>
+
+          <p class="card-text" data-i18n="blog-2-text">
+            Empowering children to make their own choices builds confidence and mental resilience.
+            Specialists recommend a supportive environment to ensure healthy emotional growth and strong future foundations
+          </p>
+
+          <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8013550/" class="btn-text title-lg" target="_blank" data-i18n="blog-readmore">
+            Read More
+          </a>
+
+        </div>
+      </li>
+
+      <li>
+        <div class="blog-card has-before has-after" data-reveal="bottom">
+
+          <div class="meta-wrapper">
+
+            <div class="card-meta">
+              <ion-icon name="person-outline"></ion-icon>
+              <span class="span" data-i18n="blog-admin">By Admin</span>
+            </div>
+
+            <div class="card-meta">
+              <ion-icon name="folder-outline"></ion-icon>
+              <span class="span" data-i18n="blog-category">Specialist</span>
+            </div>
+
+          </div>
+
+          <h3 class="headline-sm card-title" data-i18n="blog-3-title">
+            How do binge eating and drinking impact the liver?
+          </h3>
+
+          <time class="title-sm date" datetime="2026-03-23" data-i18n="blog-3-date">
+            23 March, 2026
+          </time>
+
+          <p class="card-text" data-i18n="blog-3-text">
+            Excessive consumption of processed foods can lead to significant fat accumulation in the liver.
+            Adopting a balanced diet and regular exercise is crucial for preventing damage and restoring vital functions
+          </p>
+
+          <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4663390/" class="btn-text title-lg" target="_blank" data-i18n="blog-readmore">
+            Read More
+          </a>
+
+        </div>
+      </li>
+
+    </ul>
+
+  </div>
+</section>
+
+
+
+  <!-- 
+    - #FOOTER
+  -->
+
+  <footer class="footer" id="contact" style="background-image: url('./assets/images/footer-bg.png')">
+  <div class="container">
+
+    <div class="section footer-top">
+
+      <div class="footer-brand" data-reveal="bottom">
+
+        <a href="#" class="logo">
+          <img src="./assets/images/logo.svg" width="136" height="46" loading="lazy" alt="Medlab home" data-i18n="footer-logo-alt">
+        </a>
+
+        <ul class="contact-list has-after">
+
+          <li class="contact-item">
+
+            <div class="item-icon">
+              <ion-icon name="mail-open-outline"></ion-icon>
+            </div>
+
+            <div>
+              <p data-i18n="footer-main-email">Main Email : <a href="mailto:contact@website.com" class="contact-link">contact@website.com</a></p>
+
+              <p data-i18n="footer-inquiries">Inquiries : <a href="mailto:Info@mail.com" class="contact-link">Info@mail.com</a></p>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="item-icon">
+              <ion-icon name="call-outline"></ion-icon>
+            </div>
+
+            <div>
+              <p data-i18n="footer-office-tel">Office Telephone : <a href="tel:01012345678" class="contact-link">01012345678</a></p>
+
+              <p data-i18n="footer-mobile">Mobile : <a href="tel:031234567" class="contact-link">03 1234567</a></p>
+            </div>
+
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="footer-list" data-reveal="bottom">
+
+        <p class="headline-sm footer-list-title" data-i18n="footer-about-us">About Us</p>
+
+        <p class="text" data-i18n="footer-about-text">
+          Top-tier healthcare through expert teams and advanced technology
+        </p>
+
+        <address class="address">
+          <ion-icon name="map-outline"></ion-icon>
+
+          <span class="text" data-i18n="footer-address">
+            Egypt, Alexandria <br>
+            Victoria 51 street
+          </span>
+        </address>
+
+      </div>
+
+      <ul class="footer-list" data-reveal="bottom">
+
+        <li>
+          <p class="headline-sm footer-list-title" data-i18n="footer-services">Services</p>
+        </li>
+
+        <li>
+          <a href="#" class="text footer-link" data-i18n="footer-service-conditions">Conditions</a>
+        </li>
+
+        <li>
+          <a href="#" class="text footer-link" data-i18n="footer-service-listing">Listing</a>
+        </li>
+
+        <li>
+          <a href="#" class="text footer-link" data-i18n="footer-service-how-it-works">How It Works</a>
+        </li>
+
+        <li>
+          <a href="#" class="text footer-link" data-i18n="footer-service-what-we-offer">What We Offer</a>
+        </li>
+
+        <li>
+          <a href="#" class="text footer-link" data-i18n="footer-service-latest-news">Latest News</a>
+        </li>
+
+        <li>
+          <a href="#" class="text footer-link" data-i18n="footer-service-contact-us">Contact Us</a>
+        </li>
+
+      </ul>
+
+      <ul class="footer-list" data-reveal="bottom">
+
+        <li>
+          <p class="headline-sm footer-list-title" data-i18n="footer-useful-links">Useful Links</p>
+        </li>
+
+        <li>
+          <a href="#" class="text footer-link" data-i18n="footer-link-conditions">Conditions</a>
+        </li>
+
+        <li>
+          <a href="#" class="text footer-link" data-i18n="footer-link-terms">Terms of Use</a>
+        </li>
+
+        <li>
+          <a href="#" class="text footer-link" data-i18n="footer-link-our-services">Our Services</a>
+        </li>
+
+        <li>
+          <a href="#" class="text footer-link" data-i18n="footer-link-join-doctor">Join as a Doctor</a>
+        </li>
+
+        <li>
+          <a href="#" class="text footer-link" data-i18n="footer-link-new-guests">New Guests List</a>
+        </li>
+
+        <li>
+          <a href="#" class="text footer-link" data-i18n="footer-link-team-list">The Team List</a>
+        </li>
+
+      </ul>
+
+      <div class="footer-list" data-reveal="bottom">
+
+        <p class="headline-sm footer-list-title" data-i18n="footer-subscribe">Subscribe</p>
+
+        <form action="" class="footer-form">
+          <input type="email" name="email" placeholder="Email" class="input-field title-lg" data-i18n-placeholder="footer-subscribe-placeholder">
+
+          <button type="submit" class="btn has-before title-md" data-i18n="footer-subscribe-btn">Subscribe</button>
+        </form>
+
+        <p class="text" data-i18n="footer-subscribe-text">
+          Get the latest updates via email. Any time you may unsubscribe
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <p class="text copyright" data-i18n="footer-copyright">
+        &copy; Medlab 2026 | This Website Designed By Mostafa Abdelkader
+      </p>
+
+      <ul class="social-list">
+
+        <li>
+          <a href="#" class="social-link" data-i18n="footer-social-facebook">
+            <ion-icon name="logo-facebook"></ion-icon>
+          </a>
+        </li>
+
+        <li>
+          <a href="#" class="social-link" data-i18n="footer-social-twitter">
+            <ion-icon name="logo-twitter"></ion-icon>
+          </a>
+        </li>
+
+        <li>
+          <a href="#" class="social-link" data-i18n="footer-social-google">
+            <ion-icon name="logo-google"></ion-icon>
+          </a>
+        </li>
+
+        <li>
+          <a href="#" class="social-link" data-i18n="footer-social-linkedin">
+            <ion-icon name="logo-linkedin"></ion-icon>
+          </a>
+        </li>
+
+        <li>
+          <a href="#" class="social-link" data-i18n="footer-social-pinterest">
+            <ion-icon name="logo-pinterest"></ion-icon>
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+
+  <!-- 
+    - #BACK TO TOP
+  -->
+
+  <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
+    <ion-icon name="chevron-up"></ion-icon>
+  </a>
+
+
+
+
+
+  <!-- 
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- 
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
